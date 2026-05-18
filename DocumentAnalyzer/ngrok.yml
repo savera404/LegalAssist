@@ -1,0 +1,10 @@
+version: "2"
+authtoken: YOUR_ACTUAL_TOKEN
+
+tunnels:
+  frontend:
+    proto: http
+    addr: 3000
+  backend:
+    proto: http
+    addr: 8000

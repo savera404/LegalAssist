@@ -1,0 +1,28 @@
+**Case Name:**  
+MST. GAMAN — PETITIONER v. TAJ DIN — RESPONDENT  
+
+**Court:**  
+Lahore High Court  
+
+**Year:**  
+1968  
+
+**Legal Issue:**  
+Whether the Lahore High Court has jurisdiction to order the transfer of a suit pending in one Family Court (Lahore) to another Family Court (Vehari).  
+
+**Relevant Law / Sections:**  
+- Constitution of Pakistan, 1962 – Article 102 (superintendence of subordinate courts)  
+- West Pakistan Family Courts Act, 1964 – Sections 3, 14, 17, 24, 25, 151 (exclusive jurisdiction, transfer, and procedural rules)  
+- Code of Civil Procedure – Sections 24, 151 (application for transfer)  
+
+**Key Facts (brief):**  
+1. Petitioner filed a suit for dissolution of marriage in the Family Court at Vehari (District Multan).  
+2. Respondent filed a suit for restitution of conjugal rights in the Family Court of Lahore.  
+3. Petitioner applied to the Lahore High Court under Sections 24 and 151 of the CPC and Article 102 of the Constitution to transfer the respondent’s suit to the Family Court at Vehari, where her dissolution suit was pending.  
+4. Respondent had no objection to the transfer but argued that the High Court lacked jurisdiction to transfer a suit between subordinate Family Courts.  
+
+**Holding / Decision:**  
+The Lahore High Court held that, under Article 102 of the Constitution, it possesses supervisory jurisdiction over all subordinate courts and may direct the transfer of any suit from one subordinate court to another. Consequently, the Court granted the petition and transferred the respondent’s suit to the Family Court at Vehari.  
+
+**Legal Principle Established:**  
+A High Court, pursuant to Article 102 of the Constitution of Pakistan, has the authority to supervise subordinate courts and to direct the transfer of suits between such courts.

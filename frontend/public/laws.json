@@ -1,0 +1,153 @@
+[
+  [
+  {
+  "actName": "The Muslim Family Law Ordinance 1961",
+  "clauseNumber": "5",
+  "title": "Registration of Marriages",
+  "description": "This clause requires that every Muslim marriage (Nikah) must be officially registered under the Muslim Family Laws Ordinance, 1961. It outlines the responsibilities of the Union Council, the role of Nikah Registrars, the reporting obligations, penalties for non-compliance, and access to marriage records.",
+  "subCategory": "69065eb168f2d62d1033dede",
+  "subClauses": [
+    {
+      "subsubClauseNumber": "1",
+      "lawTextEnglish": "Every marriage solemnized under Muslim Law shall be registered in accordance with the provisions of this Ordinance.",
+      "lawTextUrdu": "ہر نکاح جو مسلم قانون کے تحت کیا جائے، اسے اس آرڈیننس کے مطابق رجسٹر کیا جانا لازمی ہے۔",
+      "explanationEnglish": "Every Nikah (Muslim marriage) must be officially registered; it’s not enough to just perform the ceremony. The marriage must be recorded legally according to this law.",
+      "explanationUrdu": "یعنی صرف نکاح پڑھانا کافی نہیں — ہر نکاح کو قانونی طور پر رجسٹر کروانا بھی ضروری ہے تاکہ وہ حکومت کے ریکارڈ میں موجود ہو۔"
+    },
+    {
+      "subClauseNumber": "2",
+      "lawTextEnglish": "For the purpose of registration of marriages under this Ordinance, the Union Council shall grant licences to one or more persons, to be called Nikah Registrars, but in no case shall more than one Nikah Registrar be licensed for any one Ward.",
+      "lawTextUrdu": "نکاحوں کی رجسٹریشن کے لیے یونین کونسل ایک یا ایک سے زیادہ افراد کو لائسنس دے گی جنہیں 'نکاح رجسٹرار' کہا جائے گا، مگر کسی ایک وارڈ کے لیے ایک سے زیادہ نکاح رجسٹرار مقرر نہیں کیے جائیں گے۔",
+      "explanationEnglish": "The Union Council gives licenses to certain people who are officially allowed to register marriages. These are called Nikah Registrars. There can only be one official Nikah Registrar per area (Ward).",
+      "explanationUrdu": "یعنی یونین کونسل کے ذریعے صرف منظور شدہ نکاح رجسٹرار ہی نکاح رجسٹر کر سکتا ہے۔ ایک علاقے (وارڈ) میں صرف ایک رجسٹرار ہوگا تاکہ نظام منظم رہے۔"
+    },
+    {
+      "subClauseNumber": "3",
+      "lawTextEnglish": "Every marriage not solemnized by the Nikah Registrar shall, for the purpose of registration under this Ordinance, be reported to him by the person who has solemnized such marriage.",
+      "lawTextUrdu": "جو نکاح نکاح رجسٹرار نے خود نہ پڑھایا ہو، اس کی اطلاع وہ شخص جس نے نکاح پڑھایا ہے، لازمی طور پر متعلقہ نکاح رجسٹرار کو دے گا تاکہ وہ رجسٹر ہو سکے۔",
+      "explanationEnglish": "If a Nikah is performed by someone other than the official Nikah Registrar (like an Imam), that person must report the marriage details to the Nikah Registrar so it can be officially registered.",
+      "explanationUrdu": "اگر نکاح کسی امام یا دوسرے شخص نے پڑھایا ہو، تو اسے نکاح رجسٹرار کو لازمی اطلاع دینا ہوگی تاکہ نکاح کا اندراج (registration) ہو جائے۔"
+    },
+    {
+      "subClauseNumber": "4",
+      "lawTextEnglish": "Whoever contravenes the provisions of sub-section (3) shall be punishable with simple imprisonment for a term which may extend to three months, or with fine which may extend to one thousand rupees, or with both.",
+      "lawTextUrdu": "جو شخص شق (3) کی خلاف ورزی کرے گا، اسے تین ماہ تک قید، یا ایک ہزار روپے تک جرمانہ، یا دونوں سزائیں دی جا سکتی ہیں۔",
+      "explanationEnglish": "If the person who performs the Nikah (like an Imam) doesn’t report the marriage to the Nikah Registrar, they can face up to 3 months in jail, or a fine up to Rs. 1,000, or both.",
+      "explanationUrdu": "اگر نکاح پڑھانے والا شخص نکاح رجسٹرار کو اطلاع نہیں دیتا، تو یہ قانونی جرم ہے۔ اسے سزا یا جرمانہ یا دونوں دیے جا سکتے ہیں۔"
+    },
+    {
+      "subClauseNumber": "5",
+      "lawTextEnglish": "The form of nikahnama, the registers to be maintained by Nikah Registrars, the records to be preserved by Union Councils, the manner in which marriage shall be registered and copies of nikahnama shall be supplied to the parties, and the fees to be charged thereof, shall be such as may be prescribed.",
+      "lawTextUrdu": "نکاح نامے کا فارم، نکاح رجسٹرار کے رکھے جانے والے رجسٹر، یونین کونسل میں محفوظ کیے جانے والے ریکارڈ، نکاح رجسٹر کرنے کا طریقہ، فریقین کو نکاح نامے کی کاپیاں فراہم کرنے کا طریقہ اور رجسٹریشن کی فیس — یہ سب حکومت کے مقرر کردہ قواعد کے مطابق ہوں گے۔",
+      "explanationEnglish": "The government sets the official Nikahnama form, the process for record keeping, and the fees. Both bride and groom must receive copies, and all records are maintained systematically under government rules.",
+      "explanationUrdu": "حکومت طے کرتی ہے کہ نکاح نامے کا سرکاری فارم کون سا ہوگا، نکاح رجسٹرار اور یونین کونسل ریکارڈ کیسے رکھیں گے، دلہا دلہن کو کاپی کیسے دی جائے گی، اور رجسٹریشن کی فیس کتنی ہوگی۔ یعنی پورا نظام حکومت کے بنائے ہوئے اصولوں کے مطابق چلے گا۔"
+    },
+    {
+      "subClauseNumber": "6",
+      "lawTextEnglish": "Any person may, on payment of the prescribed fee, if any, inspect at the office of the Union Council the record preserved under sub-section (5), or obtain a copy of any entry therein.",
+      "lawTextUrdu": "کوئی بھی شخص، مقررہ فیس ادا کر کے، یونین کونسل کے دفتر میں رکھے گئے نکاح کے ریکارڈ کو دیکھ سکتا ہے یا اس کی کاپی حاصل کر سکتا ہے۔",
+      "explanationEnglish": "Anyone (such as the bride, groom, or a court) can view or get a copy of a registered marriage record from the Union Council office by paying the required fee.",
+      "explanationUrdu": "اگر کسی کو نکاح کا ثبوت چاہیے (مثلاً عدالت یا کسی اور مقصد کے لیے)، تو وہ یونین کونسل جا کر نکاح کا ریکارڈ دیکھ سکتا ہے یا اس کی کاپی حاصل کر سکتا ہے، بس تھوڑی فیس ادا کرنی ہوگی۔"
+    }
+  ]
+},
+{
+  "actName": "The Muslim Family Laws Ordinance 1961",
+  "clauseNumber": "6",
+  "title": "Polygamy",
+  "description": "This clause restricts a man from marrying another woman during an existing marriage unless he obtains written permission from the Arbitration Council.",
+  "subCategory": "69065eb168f2d62d1033dede",
+  "subClauses": [
+    {
+      "subClauseNumber": "1",
+      "lawTextEnglish": "No man, during the subsistence of an existing marriage, shall except with the previous permission in writing of the Arbitration Council, contract another marriage, nor shall any such marriage contracted without such permission be registered under this Ordinance.",
+      "lawTextUrdu": "اگر کوئی آدمی شادی شدہ ہے، تو وہ دوسری شادی بغیر ثالثی کونسل کی لکھی ہوئی اجازت کے نہیں کر سکتا۔ اگر وہ اجازت کے بغیر شادی کرے، تو وہ نکاح رجسٹر نہیں ہوگا۔",
+      "explanationEnglish": "A man who is already married cannot marry another woman while his first marriage is still valid unless he gets written permission from the Arbitration Council. If he marries without this permission, that marriage cannot be legally registered.",
+      "explanationUrdu": "اگر کوئی آدمی شادی شدہ ہے تو وہ دوسری شادی تبھی کر سکتا ہے جب ثالثی کونسل سے تحریری اجازت حاصل کرے۔ اجازت کے بغیر شادی کی صورت میں وہ نکاح قانونی طور پر رجسٹر نہیں ہوگا۔"
+    },
+    {
+      "subClauseNumber": "2",
+      "lawTextEnglish": "An application for permission under Sub-section (1) shall be submitted to the Chairman in the prescribed manner together with the prescribed fee, and shall state reasons for the proposed marriage, and whether the consent of existing wife or wives has been obtained thereto.",
+      "lawTextUrdu": "اجازت لینے کے لیے مرد کو چیئرمین کو درخواست دینی ہوگی۔ درخواست میں مقررہ فیس دینا ہوگی، وجہ بتانی ہوگی کہ دوسری شادی کیوں ضروری ہے، اور یہ بھی بتانا ہوگا کہ پہلی بیوی یا بیویوں کی رضامندی ہے یا نہیں۔",
+      "explanationEnglish": "To get permission, the man must apply to the Chairman of the Council. He must pay the required fee, give reasons for wanting another marriage, and mention if his current wife or wives agree to it.",
+      "explanationUrdu": "دوسری شادی کی اجازت لینے کے لیے مرد کو چیئرمین کو درخواست دینا ضروری ہے جس میں فیس، وجوہات اور پہلی بیوی کی رضامندی کا ذکر ہو۔"
+    },
+    {
+      "subClauseNumber": "3",
+      "lawTextEnglish": "On receipt of the application, the Chairman shall ask the applicant and his existing wife or wives each to nominate a representative, and the Arbitration Council so constituted may, if satisfied that the proposed marriage is necessary and just, grant, subject to such conditions if any, as may be deemed fit, the permission applied for.",
+      "lawTextUrdu": "چیئرمین درخواست ملنے کے بعد شوہر اور بیوی/بیویوں سے کہے گا کہ وہ اپنے اپنے نمائندے مقرر کریں۔ ان نمائندوں کے ساتھ ثالثی کونسل بنائی جائے گی۔ اگر کونسل سمجھے کہ دوسری شادی ضروری اور منصفانہ ہے، تو وہ اجازت دے سکتی ہے، کچھ شرائط کے ساتھ بھی۔",
+      "explanationEnglish": "When the Chairman receives the application, he will ask both the husband and wife/wives to nominate representatives. The Arbitration Council, including these representatives, will decide whether the new marriage is necessary and fair, and may grant permission with or without conditions.",
+      "explanationUrdu": "چیئرمین شوہر اور بیوی دونوں سے نمائندے مقرر کرنے کو کہے گا۔ یہ نمائندے ثالثی کونسل کا حصہ ہوں گے، جو فیصلہ کرے گی کہ دوسری شادی ضروری اور منصفانہ ہے یا نہیں۔"
+    },
+    {
+      "subClauseNumber": "4",
+      "lawTextEnglish": "In deciding the application, the Arbitration Council shall record its reasons for the decision and any party may, within the prescribed period and after paying the prescribed fee, apply for revision to the Collector in West Pakistan or the Sub-Divisional Officer in East Pakistan. Their decision shall be final and cannot be challenged in any Court.",
+      "lawTextUrdu": "کونسل اپنے فیصلے کی وجوہات درج کرے گی۔ اگر کسی فریق کو فیصلہ پسند نہ ہو تو وہ مقررہ مدت اور فیس کے اندر مغربی پاکستان میں کلیکٹر یا مشرقی پاکستان میں سب ڈویژنل آفیسر (SDO) کے پاس اپیل کر سکتا ہے۔ ان کا فیصلہ حتمی ہوگا اور عدالت میں چیلنج نہیں کیا جا سکتا۔",
+      "explanationEnglish": "The Council must record its reasons for approval or rejection. If someone disagrees, they can appeal — in West Pakistan to the Collector and in East Pakistan to the Sub-Divisional Officer. Their decision will be final and not open to court challenge.",
+      "explanationUrdu": "کونسل کو اپنے فیصلے کی وجوہات لکھنی ہوں گی۔ اگر کوئی فریق مطمئن نہ ہو تو وہ اپیل کر سکتا ہے، اور ان کا فیصلہ آخری ہوگا جو عدالت میں چیلنج نہیں کیا جا سکتا۔"
+    },
+    {
+      "subClauseNumber": "5",
+      "lawTextEnglish": "Any man who contracts another marriage without the permission of the Arbitration Council shall (a) pay immediately the entire amount of the dower due to the existing wife or wives, recoverable as arrears of land revenue if not paid; and (b) be punishable with simple imprisonment up to one year or fine up to five thousand rupees or both.",
+      "lawTextUrdu": "اگر مرد بغیر اجازت دوسری شادی کرے تو: (a) اسے اپنی پہلی بیوی یا بیویوں کا پورا مہر فوراً ادا کرنا ہوگا۔ اگر نہ دے تو حکومت زمین کے ٹیکس کی طرح وصول کرے گی۔ (b) اسے ایک سال تک قید یا پانچ ہزار روپے تک جرمانہ یا دونوں ہو سکتے ہیں۔",
+      "explanationEnglish": "If a man marries without permission, he must immediately pay the full dower owed to his first wife or wives. If he doesn’t, the amount will be recovered like land tax. He can also be jailed for up to one year or fined up to five thousand rupees or both.",
+      "explanationUrdu": "اجازت کے بغیر دوسری شادی کی صورت میں مرد کو پہلی بیوی کا پورا مہر فوراً ادا کرنا ہوگا، بصورت دیگر حکومت اسے ٹیکس کی طرح وصول کرے گی۔ ساتھ ہی اسے ایک سال قید، پانچ ہزار روپے جرمانہ یا دونوں ہو سکتے ہیں۔"
+    }
+  ]
+}
+], 
+[
+  {
+  "actName": "The Muslim Family Laws Ordinance 1961",
+  "clauseNumber": "7",
+  "title": "Talaq (Divorce by Husband)",
+  "description": "This clause explains the legal procedure for a husband to pronounce and register a talaq (divorce) under the ordinance, including notice, waiting period, reconciliation, and punishment for non-compliance.",
+  "subCategory": "69065bbee159125bd88bb6aa",
+  "subClauses": [
+    {
+      "clauseNumber": "1",
+      "lawTextEnglish": "Any man who wishes to divorce his wife shall, as soon as may be after the pronouncement of talaq in any form whatsoever, give the Chairman a notice in writing of his having done so, and shall supply a copy thereof to the wife.",
+      "lawTextUrdu": "اگر کوئی مرد اپنی بیوی کو طلاق دے تو اسے فوراً تحریری اطلاع ثالثی کونسل کے چیئرمین کو دینا ہوگی اور ایک کاپی بیوی کو بھی دینی ہوگی۔",
+      "explanationEnglish": "If a man divorces his wife, he must immediately send a written notice to the Chairman of the Arbitration Council and also give a copy to his wife.",
+      "explanationUrdu": "اگر کوئی شخص اپنی بیوی کو طلاق دے تو اسے فوراً تحریری اطلاع چیئرمین کو بھیجنی ہوگی اور ایک نقل بیوی کو بھی دینی ہوگی۔"
+    },
+    {
+      "clauseNumber": "2",
+      "lawTextEnglish": "Whoever contravenes the provisions of sub-section (1) shall be punishable with simple imprisonment for a term which may extend to one year, or with fine which may extend to five thousand rupees, or with both.",
+      "lawTextUrdu": "اگر مرد یہ قاعدہ نہ مانے اور چیئرمین کو اطلاع نہ دے تو اسے ایک سال تک قید یا پانچ ہزار روپے تک جرمانہ یا دونوں ہو سکتے ہیں۔",
+      "explanationEnglish": "If a man does not follow this rule and fails to send the written notice, he can be punished with imprisonment up to one year, or a fine up to 5000 rupees, or both.",
+      "explanationUrdu": "اگر مرد یہ اصول نہ مانے تو اسے ایک سال تک قید یا پانچ ہزار روپے تک جرمانہ یا دونوں ہو سکتے ہیں۔"
+    },
+    {
+      "clauseNumber": "3",
+      "lawTextEnglish": "Save as provided in sub-section (5), talaq, unless revoked earlier, shall not be effective until the expiration of ninety days from the day on which notice under sub-section (1) is delivered to the Chairman.",
+      "lawTextUrdu": "اگر طلاق واپس نہ لی جائے تو وہ چیئرمین کو اطلاع دینے کی تاریخ سے نوے دن گزرنے کے بعد نافذ ہوگی۔",
+      "explanationEnglish": "Unless the talaq is taken back (revoked) earlier, it will not become effective until 90 days have passed from the date the notice was given to the Chairman.",
+      "explanationUrdu": "اگر طلاق واپس نہ لی جائے تو وہ نوے دن بعد نافذ ہوگی، یعنی طلاق فوری طور پر مؤثر نہیں ہوتی۔"
+    },
+    {
+      "clauseNumber": "4",
+      "lawTextEnglish": "Within thirty days of the receipt of notice under sub-section (1), the Chairman shall constitute an Arbitration Council for the purpose of bringing about a conciliation between the parties.",
+      "lawTextUrdu": "چیئرمین کو نوٹس ملنے کے تیس دن کے اندر ثالثی کونسل تشکیل دینی ہوگی تاکہ شوہر اور بیوی کے درمیان صلح کرائی جا سکے۔",
+      "explanationEnglish": "Within 30 days of receiving the notice, the Chairman must form an Arbitration Council to try to bring reconciliation between the husband and wife.",
+      "explanationUrdu": "نوٹس ملنے کے بعد چیئرمین کو تیس دن کے اندر صلح کرانے کی کوشش کے لیے ثالثی کونسل بنانی ہوگی۔"
+    },
+    {
+      "clauseNumber": "5",
+      "lawTextEnglish": "If the wife be pregnant at the time talaq is pronounced, talaq shall not be effective until the period mentioned in sub-section (3) or the pregnancy, whichever later, ends.",
+      "lawTextUrdu": "اگر بیوی کو طلاق دیتے وقت حمل ہو تو طلاق اس وقت تک نافذ نہیں ہوگی جب تک نوے دن کی مدت اور حمل دونوں ختم نہ ہو جائیں — یعنی جو مدت بعد میں ختم ہو، وہی مانی جائے گی۔",
+      "explanationEnglish": "If the wife is pregnant when talaq is pronounced, it will not take effect until both the 90-day period and the pregnancy have ended — whichever happens later.",
+      "explanationUrdu": "اگر بیوی حاملہ ہو تو طلاق تب تک مؤثر نہیں ہوگی جب تک حمل اور نوے دن دونوں ختم نہ ہو جائیں۔"
+    },
+    {
+      "clauseNumber": "6",
+      "lawTextEnglish": "Nothing shall debar a wife whose marriage has been terminated by talaq effective under this section from remarrying the same husband, without an intervening marriage with a third person, unless such termination is for the third time so effective.",
+      "lawTextUrdu": "جب طلاق نافذ ہو جائے تو بیوی اسی شوہر سے دوبارہ شادی کر سکتی ہے، بشرطیکہ درمیان میں کسی دوسرے مرد سے نکاح نہ ہوا ہو۔ لیکن اگر یہ تیسری طلاق ہو تو درمیانی نکاح (حلالہ) ضروری ہوگا۔",
+      "explanationEnglish": "After talaq becomes effective, the wife can remarry the same husband without marrying another man in between — except if it is the third divorce, in which case halala (intervening marriage) is required.",
+      "explanationUrdu": "جب طلاق نافذ ہو جائے تو بیوی دوبارہ اسی شوہر سے نکاح کر سکتی ہے، لیکن اگر یہ تیسری طلاق ہو تو درمیان میں کسی دوسرے نکاح (حلالہ) کے بغیر دوبارہ شادی ممکن نہیں۔"
+    }
+  ]
+}
+
+]
+]
